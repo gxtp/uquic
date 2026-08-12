@@ -16,13 +16,7 @@ Development is still in progress and we welcome any contributions adding new fea
 
 # Disclaimer
 
-This repository belongs to a large research project on how to fingerprint QUIC clients and how to mitigate such fingerprinting. We do not encourage any malicious use of this project's output, including this repository, [uTLS](https://github.com/refraction-networking/utls), and [clienthellod](https://github.com/refraction-networking/clienthellod).
-
-Our research paper is still yet to be published and therefore this repository is neither ready for production use nor peer-reviewed. And the scope of our research is limited that such mimicry backed by this library MAY NOT be realisticly indistinguishable from the real QUIC clients being mimicked, and some misuses of this library MAY lead to easier fingerprinting against the mimic. We welcome any contributions to improve the realism of the mimicry, as well as expanding the scope of this project.
-
-For anyone intending to use this library for censorship circumvention, please be sure to understand the risks and limitations of this library.
-
-If you are interested in our research, please stay tuned for our paper.
+This library is NOT realisticly indistinguishable from the real QUIC clients being mimicked, and some misuses of this library MAY lead to easier fingerprinting against the mimic. This library MUST NOT be used in anti-circumstancal usages.
 
 # Development in Progress
 
