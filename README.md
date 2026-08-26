@@ -8,8 +8,6 @@
 
 uQUIC is a fork of [quic-go](https://github.com/quic-go/quic-go), which provides Initial Packet fingerprinting resistance and other features. While the handshake is still performed by quic-go, this library provides interface to customize the unencrypted Initial Packet which may reveal fingerprint-able information.
 
-Golang 1.20+ is required.
-
 If you have any questions, bug reports or contributions, you are welcome to publish those on GitHub. You may also reach out to one of the maintainers via gaukas.wang@colorado.edu.
 
 Development is still in progress and we welcome any contributions adding new features or fixing extant bugs.
